@@ -29,11 +29,12 @@ const SignUp: React.FC<SignUpProps> = ({ switchToLogin }) => {
       return;
     }
 
-    if (!email.endsWith('@iitgn.ac.in')) {
-      setError('Only iitgn.ac.in emails are allowed.');
-      setLoading(false);
-      return;
-    }
+    // Domain check removed for open access
+    // if (!email.endsWith('@iitgn.ac.in')) {
+    //   setError('Only iitgn.ac.in emails are allowed.');
+    //   setLoading(false);
+    //   return;
+    // }
 
     if (password !== confirmPassword) {
       setError('Passwords do not match.');

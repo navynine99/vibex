@@ -25,11 +25,12 @@ const Login: React.FC<LoginProps> = ({ switchToSignUp }) => {
       return;
     }
 
-    if (!email.endsWith('@iitgn.ac.in')) {
-      setError('Only iitgn.ac.in emails are allowed.');
-      setLoading(false);
-      return;
-    }
+    // Domain check removed for open access
+    // if (!email.endsWith('@iitgn.ac.in')) {
+    //   setError('Only iitgn.ac.in emails are allowed.');
+    //   setLoading(false);
+    //   return;
+    // }
 
     const { error } = await supabase.auth.signInWithPassword({
       email,
